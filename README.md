@@ -1,192 +1,135 @@
-# 👋 Hi, I'm Paridhi Goyal
+# Hi, I'm Paridhi Goyal 👋
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=500&lines=Software+Developer;AI+%26+Data+Engineering+Enthusiast;Building+Multi-Agent+%26+RAG+Systems)](https://git.io/typing-svg)
+**Software Engineer · Open-Source Contributor · Backend & Distributed Systems · Applied AI**
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=19&pause=1800&color=2E9EF7&center=true&vCenter=true&width=650&lines=Building+reliable+distributed+systems;Contributing+to+open-source+communities;Exploring+AI-native+software+engineering)](https://git.io/typing-svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paridhigoyal11/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Paridhi1112)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:paridhi.goyal1112@gmail.com)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Paridhi11/)
 
-📍 **Dallas, TX** | 🎓 **MS in Information Technology @ Rensselaer Polytechnic Institute** | 💼 **Ex-Oracle**
+Seattle, WA · Rensselaer Polytechnic Institute · Open to Software Engineering opportunities
 
 </div>
 
----
+## About me
 
-## 🚀 About Me
+I'm a software engineer who enjoys understanding how complex systems work, why they fail, and how to make them more reliable. My interests span **backend engineering, distributed systems, data infrastructure and applied AI**, with a particular enthusiasm for solving problems in real-world codebases.
 
-I'm a **Software Developer** passionate about building scalable web applications and exploring the intersection of **AI and Data Engineering**. With a background in Information Technology, I focus on writing clean, efficient code and solving complex architectural problems.
+Open source is central to how I grow as an engineer. I enjoy reading unfamiliar code, tracing failures to their root cause, designing focused fixes, writing regression tests and learning from maintainer feedback. Giving back to the developer community matters to me just as much as building my own projects.
 
-- 🔭 Currently working on **multi-agent AI systems using RAG, LangChain, and MCP (Model Context Protocol)**
-- 🌱 Learning to build **agentic AI workflows**
-- 💡 Built an LLM-powered documentation platform at Tech Mahindra that cut client onboarding time by **70%**
-- 📫 Reach me at: **paridhi.goyal1112@gmail.com**
+I'm also exploring how AI can improve the software engineering lifecycle — from navigating large codebases and generating test hypotheses to debugging and evaluating architectural trade-offs. I use tools such as **Claude Code and ChatGPT** to accelerate learning and experimentation, while independently reasoning about correctness, validating changes with tests and taking responsibility for the code I submit.
 
----
+## Open source — learning in public, contributing with purpose
 
-## 💻 Tech Stack
+I contribute to established projects across the data, infrastructure and developer-tooling ecosystems.
 
-### Languages & Core
-[![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)]()
-[![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)]()
-[![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)]()
-[![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)]()
-[![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white)]()
+| Project | Areas of contribution | Explore my work |
+| :--- | :--- | :--- |
+| **[StarRocks](https://github.com/StarRocks/starrocks)** | Distributed OLAP databases, Iceberg integration, SQL correctness, concurrency and metadata lifecycle | [Pull requests](https://github.com/StarRocks/starrocks/pulls?q=is%3Apr+author%3AParidhi1112) |
+| **[Apache Airflow](https://github.com/apache/airflow)** | Workflow orchestration, asynchronous triggers, event processing, AWS and Kafka integrations | [Pull requests](https://github.com/apache/airflow/pulls?q=is%3Apr+author%3AParidhi1112) |
+| **[Apache NiFi](https://github.com/apache/nifi)** | Dataflow reliability, processor lifecycle and session management | [NIFI-16684](https://github.com/apache/nifi/pull/12099) |
+| **[Spring Tools](https://github.com/spring-projects/spring-tools)** | Java developer tooling, Spring bean completion and Lombok integration | [GH-2128](https://github.com/spring-projects/spring-tools/pull/2142) |
+| **[Firecrawl](https://github.com/firecrawl/firecrawl)** | Python SDK behavior, API request handling and unit testing | [Pull requests](https://github.com/firecrawl/firecrawl/pulls?q=is%3Apr+author%3AParidhi1112) |
 
-### Frameworks & Libraries
-[![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)]()
-[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)]()
-[![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)]()
-[![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)]()
-[![Django](https://img.shields.io/badge/django-%23092e20.svg?style=for-the-badge&logo=django&logoColor=white)]()
+### Selected merged contributions
 
-### Cloud & DevOps
-[![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)]()
-[![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)]()
-[![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)]()
-[![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)]()
+| Pull request | Engineering problem |
+| :--- | :--- |
+| [StarRocks #86845](https://github.com/StarRocks/starrocks/pull/86845) | Use slot IDs instead of positional assumptions for Iceberg operation-code routing |
+| [StarRocks #85450](https://github.com/StarRocks/starrocks/pull/85450) | Correct hidden-path handling during Iceberg orphan-file cleanup |
+| [StarRocks #87550](https://github.com/StarRocks/starrocks/pull/87550) | Skip unavailable frontend nodes during external-table refresh |
+| [Airflow #78902](https://github.com/apache/airflow/pull/78902) | Prevent triggerer heartbeat starvation during event bursts |
+| [Airflow #79391](https://github.com/apache/airflow/pull/79391) | Preserve Kinesis shard recovery position after triggerer restart |
+| [Airflow #79314](https://github.com/apache/airflow/pull/79314) | Prevent unsupported DynamoDB sensor triggers from being used as asset watchers |
 
-### AI / ML & Agentic Systems
-[![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)]()
-[![RAG](https://img.shields.io/badge/RAG-4B0082?style=for-the-badge)]()
-[![Multi--Agent Systems](https://img.shields.io/badge/Multi--Agent_Systems-6A0DAD?style=for-the-badge)]()
-[![MCP](https://img.shields.io/badge/MCP-Model_Context_Protocol-0467DF?style=for-the-badge)]()
-[![LLM Integration](https://img.shields.io/badge/LLM_Integration-FF6F00?style=for-the-badge)]()
-[![Llama](https://img.shields.io/badge/Llama-0467DF?style=for-the-badge&logo=meta&logoColor=white)]()
+[**Browse all my upstream pull requests →**](https://github.com/search?q=is%3Apr+author%3AParidhi1112+-user%3AParidhi1112&type=pullrequests)
 
----
+My goal is to make meaningful, maintainable contributions: reproduce the issue, understand the underlying design, keep changes focused, protect existing behavior with regression tests, and collaborate respectfully with maintainers.
 
-## 🎓 Education
+## Technical toolkit
 
-<table>
-<tr>
-<td width="50%">
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=flat-square)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
+![Apache NiFi](https://img.shields.io/badge/Apache_NiFi-728E9B?style=flat-square&logo=apachenifi&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-### 🎓 Rensselaer Polytechnic Institute
-**M.S. Information Technology (Data Science & Analytics)**
-📍 Troy, NY | 🗓️ Aug 2025 – May 2026
-📊 **GPA: 3.93/4.0** | 🏅 Beta Gamma Sigma Honors
+| Domain | Technologies & concepts |
+| :--- | :--- |
+| **Languages** | Java, Python, JavaScript, TypeScript, SQL |
+| **Backend & APIs** | Spring ecosystem, Node.js, Express.js, Django, REST APIs, microservices, event-driven architecture |
+| **Data engineering & search** | Apache NiFi, Apache Airflow, Apache Kafka, StarRocks, Apache Iceberg, Oracle Integration Cloud (OIC), **ELK Stack (Elasticsearch, Logstash, Kibana)** |
+| **Distributed systems** | Asynchronous processing, concurrency, fault tolerance, idempotency, eventual consistency, workflow orchestration, SQL query processing |
+| **AI & ML** | LLM integration, RAG, LangChain, multi-agent systems, MCP, Google ADK, Gemini, Llama, machine learning |
+| **Cloud & infrastructure** | AWS, Oracle Cloud Infrastructure (OCI), Cloudflare Workers & Durable Objects, Docker, Linux, WSL |
+| **Frontend** | React, Next.js, JavaScript, TypeScript |
+| **Engineering practices** | Git, Maven, JUnit, pytest, debugging, regression testing, CI workflows, code review, object-oriented design |
+| **AI-assisted development** | Claude Code, ChatGPT, AI-assisted code exploration, test design and technical research |
 
-**Relevant Courses:**
-- Distributed Systems
-- Machine Learning
-- Cloud Computing
-- Database Management
-- Software Architecture
+## Engineering at scale
 
-</td>
-</tr>
-</table>
+My engineering work on **Oracle's financial workflow platform** (Aug 2024 – Aug 2025) shaped my interest in reliable systems, integration architecture and developer productivity.
 
----
+- **100K+ encrypted records/month** processed through event-driven data pipelines with **99.9% accuracy**.
+- **30% throughput improvement** through architectural changes across eight Oracle Integration Cloud services, enabling horizontal scalability to **3M+ daily transaction events**.
+- **70% reduction in client onboarding time** through an LLM-powered technical documentation platform.
 
-## 💼 Experience
+These experiences reinforced the importance of correctness, scalability and making complicated systems easier for other engineers to understand.
 
-### Software Engineer — Oracle India(Contract)
-📍 India | 🗓️ Aug 2024 – Aug 2025
+## Projects & experiments
 
-- Architected fault-tolerant, event-driven distributed data pipelines for Oracle's financial workflow platform, processing **100K+ AES-encrypted records monthly** with **99.9% accuracy**.
-- Redesigned microservices architecture across **8 Oracle Integration Cloud (OIC) services**, **enhancing throughput by 30%** and enabling horizontal scalability to **3M+ daily transaction events**.
-- Engineered an **LLM-powered documentation platform** that auto-generates system design artifacts from OIC workflows, **cutting client onboarding time by 70%**.
+| Project | What I'm exploring |
+| :--- | :--- |
+| **[ClaimArmor AI](https://github.com/Paridhi1112/claimarmor-ai)** | Multi-agent orchestration, RAG-powered research, sandboxed MCP tools and human-in-the-loop approval. Built with Python, Google ADK and Gemini. |
+| **[AI System Design Coach](https://github.com/Paridhi1112/cf_ai_system_design_coach)** | Interactive architecture interview practice using Llama, React, TypeScript and Cloudflare Durable Objects. |
+| **[OIC-to-Mermaid](https://github.com/Paridhi1112/oic-iar-to-mermaid)** | Developer productivity through automated technical documentation and visualization of OIC workflows from XML metadata and integration archives. |
 
----
+## What I'm exploring next
 
-## 🚀 Featured Projects
+- Deeper understanding of database internals, distributed coordination, concurrency and resilient data pipelines.
+- Low-level and high-level system design, with an emphasis on practical trade-offs and maintainable abstractions.
+- AI-native engineering workflows, agent orchestration, RAG evaluation and reliable tool integration.
+- More opportunities to contribute upstream, share what I learn and collaborate with developers across open-source communities.
 
-### 🤖 ClaimArmor AI — Intelligent Multi-Agent Claims Advocacy Swarm
-**Tech Stack:** Python | MCP | Google ADK | Gemini
-🔗 [GitHub Repo](https://github.com/Paridhi1112/claimarmor-ai)
+## Education
 
-Multi-agent claims advocacy system with ADK-based agent orchestration, a secure sandboxed MCP filesystem server, live RAG-powered research, and a human-in-the-loop approval gateway before any final output.
+**Rensselaer Polytechnic Institute** · M.S. Information Technology (Data Science & Analytics)  
+Aug 2025 – May 2026 · **GPA: 3.93/4.0** · Beta Gamma Sigma Honors
 
-### 🧠 Cloudflare AI System Design Coach
-**Tech Stack:** React | Cloudflare | TypeScript | Llama
-🔗 [GitHub Repo](https://github.com/Paridhi1112/cf_ai_system_design_coach)
-
-A full-stack, serverless AI Agent that acts as a Senior Staff Engineer to help users practice System Design interviews.
-
-**Key Features:**
-- 🧠 Llama-powered conversational agent that simulates real system design interviews
-- ⚡ Fully serverless architecture built on Cloudflare Durable Objects, sub-100ms latency
-- 💬 Interactive, real-time feedback loop for interview practice
-
-### 🛠️ OIC-to-Mermaid — Oracle Integration Cloud Documentation Generator
-**Tech Stack:** TypeScript | OIC | OCI
-🔗 [GitHub Repo](https://github.com/Paridhi1112/oic-iar-to-mermaid)
-
-Digests raw Oracle Integration Cloud XML metadata and `.iar` archive files to auto-compile Technical Design Documents and render interactive orchestration topologies in real-time.
-
----
-
-## 💪 LeetCode Progress
+## GitHub activity & problem solving
 
 <div align="center">
 
-### 🏆 Coding Statistics
+<img src="https://github-readme-stats.vercel.app/api?username=Paridhi1112&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub statistics" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Paridhi1112&layout=compact&theme=tokyonight&hide_border=true" alt="Top repository languages" height="165"/>
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/Paridhi11?theme=dark&font=Poppins&ext=heatmap)
+<img src="https://streak-stats.demolab.com/?user=Paridhi1112&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 
-[![LeetCode Profile](https://img.shields.io/badge/LeetCode_Profile-View_All_Solutions-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Paridhi11/)
+[![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=Paridhi1112&theme=tokyo-night&hide_border=true)](https://github.com/Paridhi1112)
+
+[![LeetCode statistics](https://leetcard.jacoblin.cool/Paridhi11?theme=dark&font=Poppins&ext=heatmap)](https://leetcode.com/u/Paridhi11/)
 
 </div>
 
----
+## Let's build something meaningful
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Paridhi1112&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Paridhi1112&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="170"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Paridhi1112&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-### 📈 Contribution Graph
-
-[![Paridhi's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Paridhi1112&theme=tokyo-night&hide_border=true)](https://github.com/Paridhi1112)
-
-</div>
-
----
-
-## 🎯 Current Focus
-
-```javascript
-const paridhi = {
-    location: "Dallas, TX",
-    background: "Information Technology",
-    currentlyLearning: ["Agentic AI Workflows", "Multi-Agent Systems", "System Design"],
-    lookingFor: "Software Engineering opportunities",
-    interests: ["AI/ML", "RAG & LLMs", "Data Engineering", "Full Stack Development", "Cloud Computing"],
-    funFact: "I build AI agents that help engineers practice for their toughest interviews!"
-};
-```
-
----
-
-## 📫 Let's Connect!
+I'm interested in software engineering opportunities and collaborations involving backend platforms, data infrastructure, distributed systems and applied AI. If you're working on a challenging engineering problem or an open-source project, I'd love to connect, exchange ideas and learn from your experience.
 
 <div align="center">
 
-**I'm always open to interesting conversations and collaboration opportunities!**
+**[LinkedIn](https://www.linkedin.com/in/paridhigoyal11/) · [Email](mailto:paridhi.goyal1112@gmail.com) · [LeetCode](https://leetcode.com/u/Paridhi11/)**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paridhigoyal11/)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:paridhi.goyal1112@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Paridhi1112)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Solve-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Paridhi11/)
+*Understand deeply. Build thoughtfully. Contribute openly. Keep learning.*
 
-</div>
-
----
-
-<div align="center">
-
-### 💡 "Building scalable solutions at the intersection of AI and Data Engineering"
-
-![Profile Views](https://komarev.com/ghpvc/?username=Paridhi1112&color=blueviolet&style=for-the-badge)
-
-⭐️ **From [Paridhi Goyal](https://github.com/Paridhi1112)** ⭐️
+![Profile views](https://komarev.com/ghpvc/?username=Paridhi1112&color=blueviolet&style=flat-square)
 
 </div>
