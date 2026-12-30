@@ -66,8 +66,8 @@ My goal is to make meaningful, maintainable contributions: reproduce the issue, 
 | Domain | Technologies & concepts |
 | :--- | :--- |
 | **Languages** | Java, Python, JavaScript, TypeScript, SQL |
-| **Backend & APIs** | Spring ecosystem, Node.js, Express.js, Django, REST APIs, microservices, event-driven architecture |
-| **Data engineering & search** | Apache NiFi, Apache Airflow, Apache Kafka, StarRocks, Apache Iceberg, Oracle Integration Cloud (OIC), **ELK Stack (Elasticsearch, Logstash, Kibana)** |
+| **Backend & APIs** | Spring ecosystem, FastAPI, Node.js, Express.js, Django, REST APIs, microservices, event-driven architecture |
+| **Data engineering & search** | Apache NiFi, Apache Airflow, Apache Kafka, StarRocks, Apache Iceberg, Oracle Integration Cloud (OIC), PostgreSQL, Supabase, **ELK Stack (Elasticsearch, Logstash, Kibana)** |
 | **Distributed systems** | Asynchronous processing, concurrency, fault tolerance, idempotency, eventual consistency, workflow orchestration, SQL query processing |
 | **AI & ML** | LLM integration, RAG, LangChain, multi-agent systems, MCP, Google ADK, Gemini, Llama, machine learning |
 | **Cloud & infrastructure** | AWS, Oracle Cloud Infrastructure (OCI), Cloudflare Workers & Durable Objects, Docker, Linux, WSL |
@@ -75,22 +75,25 @@ My goal is to make meaningful, maintainable contributions: reproduce the issue, 
 | **Engineering practices** | Git, Maven, JUnit, pytest, debugging, regression testing, CI workflows, code review, object-oriented design |
 | **AI-assisted development** | Claude Code, ChatGPT, AI-assisted code exploration, test design and technical research |
 
-## Engineering at scale
+## Professional experience
 
-My engineering work on **Oracle's financial workflow platform** (Aug 2024 – Aug 2025) shaped my interest in reliable systems, integration architecture and developer productivity.
+### Software Engineer — Oracle
+*India · Aug 2024 – Aug 2025*
 
-- **100K+ encrypted records/month** processed through event-driven data pipelines with **99.9% accuracy**.
-- **30% throughput improvement** through architectural changes across eight Oracle Integration Cloud services, enabling horizontal scalability to **3M+ daily transaction events**.
-- **70% reduction in client onboarding time** through an LLM-powered technical documentation platform.
+Worked on enterprise financial workflow systems, focusing on distributed data integration, reliability, scalability and developer productivity.
 
-These experiences reinforced the importance of correctness, scalability and making complicated systems easier for other engineers to understand.
+- Architected fault-tolerant, event-driven data pipelines processing **100K+ AES-encrypted records monthly with 99.9% accuracy**.
+- Redesigned microservices across **8 Oracle Integration Cloud services** using idempotent REST APIs and eventual-consistency patterns, improving throughput by **30%** and enabling horizontal scalability to **3M+ daily transaction events**.
+- Engineered an LLM-powered documentation platform that automatically generates system design artifacts from integration workflows, reducing client onboarding time by **70%**.
+
+This experience shaped my approach to engineering: design for failure, prioritize correctness, and build systems that are easier to operate and maintain.
 
 ## Projects & experiments
 
 | Project | What I'm exploring |
 | :--- | :--- |
+| **[MAARS Enterprise — Multi-Agent Autonomous Research System](https://github.com/Paridhi1112/MAARS-Enterprise)** (Jan – Aug 2026) | Full-stack research platform orchestrating **4 specialized AI agents** for planning, writing, editing and review. Generates citation-backed IEEE-style drafts with Tavily search, human approval checkpoints, real-time streaming, Supabase authentication and persistence, and PDF/DOCX export. Built with Next.js, TypeScript, FastAPI, Python, LangChain, Gemini and PostgreSQL. |
 | **[ClaimArmor AI](https://github.com/Paridhi1112/claimarmor-ai)** | Multi-agent orchestration, RAG-powered research, sandboxed MCP tools and human-in-the-loop approval. Built with Python, Google ADK and Gemini. |
-| **[AI System Design Coach](https://github.com/Paridhi1112/cf_ai_system_design_coach)** | Interactive architecture interview practice using Llama, React, TypeScript and Cloudflare Durable Objects. |
 | **[OIC-to-Mermaid](https://github.com/Paridhi1112/oic-iar-to-mermaid)** | Developer productivity through automated technical documentation and visualization of OIC workflows from XML metadata and integration archives. |
 
 ## What I'm exploring next
