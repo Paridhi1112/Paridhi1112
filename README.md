@@ -108,13 +108,85 @@ This experience shaped my approach to engineering: design for failure, prioritiz
 **Rensselaer Polytechnic Institute** · M.S. Information Technology (Data Science & Analytics)  
 Aug 2025 – May 2026 · **GPA: 3.93/4.0** · Beta Gamma Sigma Honors
 
-## Coding & community activity
+## Engineering impact at a glance
 
-I practice algorithms and data structures on LeetCode and apply those fundamentals to real engineering problems through open-source contributions.
+<div align="center">
 
-- **[Upstream contributions](https://github.com/search?q=is%3Apr+author%3AParidhi1112+-user%3AParidhi1112&type=pullrequests)** — bug fixes, regression tests and community collaboration.
-- **[GitHub activity](https://github.com/Paridhi1112?tab=overview)** — contribution history, repositories and ongoing work.
-- **[LeetCode profile](https://leetcode.com/u/Paridhi11/)** — problem-solving practice and coding progress.
+[![Merged PRs](https://img.shields.io/badge/Merged%20PRs-6%2B-2ea44f?style=for-the-badge)](https://github.com/search?q=is%3Apr+author%3AParidhi1112+-user%3AParidhi1112+is%3Amerged&type=pullrequests)
+[![Open PRs](https://img.shields.io/badge/Open%20PRs-15-0969da?style=for-the-badge)](https://github.com/search?q=is%3Apr+author%3AParidhi1112+-user%3AParidhi1112+is%3Aopen&type=pullrequests)
+[![Open Source Projects](https://img.shields.io/badge/Open%20Source%20Projects-5-orange?style=for-the-badge)](https://github.com/search?q=is%3Apr+author%3AParidhi1112+-user%3AParidhi1112&type=pullrequests)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Problem%20Solving-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Paridhi11/)
+
+</div>
+
+### Open-source contribution footprint
+
+```mermaid
+pie title Authored PR distribution across communities
+    "StarRocks" : 9
+    "Apache Airflow" : 8
+    "Firecrawl" : 2
+    "Apache NiFi" : 1
+    "Spring Tools" : 1
+```
+
+*Contribution snapshot: December 30, 2026. Click the badges above for the latest PR lists.*
+
+### Contribution focus
+
+```mermaid
+mindmap
+  root((Engineering Work))
+    Open Source
+      StarRocks
+      Apache Airflow
+      Apache NiFi
+      Spring Tools
+      Firecrawl
+    Backend
+      Java
+      Python
+      TypeScript
+      REST APIs
+      Microservices
+    Distributed Systems
+      Concurrency
+      Fault Tolerance
+      Event-driven Systems
+      Workflow Orchestration
+    Data Engineering
+      Kafka
+      ELK Stack
+      Iceberg
+      OIC
+    AI Engineering
+      RAG
+      Multi-Agent Systems
+      MCP
+      LangChain
+      Gemini
+    Problem Solving
+      LeetCode
+      DSA
+      System Design
+```
+
+### LeetCode progress
+
+<div align="center">
+
+<a href="https://leetcode.com/u/Paridhi11/">
+  <img src="https://leetcard.jacoblin.cool/Paridhi11?theme=dark&font=Poppins&ext=heatmap" alt="LeetCode Stats" width="430" />
+</a>
+
+</div>
+
+### Explore more
+
+- **[All upstream pull requests](https://github.com/search?q=is%3Apr+author%3AParidhi1112+-user%3AParidhi1112&type=pullrequests)**
+- **[Merged pull requests](https://github.com/search?q=is%3Apr+author%3AParidhi1112+-user%3AParidhi1112+is%3Amerged&type=pullrequests)**
+- **[GitHub contribution activity](https://github.com/Paridhi1112?tab=overview)**
+- **[LeetCode profile](https://leetcode.com/u/Paridhi11/)**
 
 ## Let's build something meaningful
 
