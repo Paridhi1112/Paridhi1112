@@ -1,4 +1,4 @@
-name: Generate snake animation
+name: Generate contribution arcade
 
 on:
   schedule:
@@ -21,7 +21,7 @@ jobs:
     permissions:
       contents: write
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 20
     steps:
       - name: Generate light and dark contribution snakes
         uses: Platane/snk/svg-only@v3
@@ -30,6 +30,16 @@ jobs:
           outputs: |
             dist/snake-light.svg?palette=github-light&color_snake=#2E9EF7
             dist/snake.svg?palette=github-dark&color_snake=#2E9EF7
+      - name: Generate Pac-Man and Galaga contribution graphs
+        uses: abozanona/pacman-contribution-graph@bc7765a57df09cd9ad4fafa082319d91fbc6bd68
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          games: 'pacman,galaga'
+      - name: Validate all arcade SVG assets
+        run: |
+          for file in snake.svg snake-light.svg pacman-contribution-graph.svg pacman-contribution-graph-dark.svg galaga-contribution-graph.svg galaga-contribution-graph-dark.svg; do
+            test -s "dist/$file" || { echo "Missing dist/$file"; exit 1; }
+          done
       - name: Publish SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
