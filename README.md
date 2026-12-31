@@ -35,18 +35,97 @@ I'm a software engineer passionate about building **reliable backend systems, di
 | [Apache Airflow #79391](https://github.com/apache/airflow/pull/79391) · **Merged** | Corrected Kinesis checkpoint recovery to avoid skipped records after triggerer restarts. **51 unit tests passed locally.** |
 | [Apache NiFi #12099](https://github.com/apache/nifi/pull/12099) · Submitted | Addressed stale session-factory references across processor restarts. **43 JUnit tests passed locally.** |
 
-**Explore by community:** [StarRocks](https://github.com/StarRocks/starrocks/pulls?q=is%3Apr+author%3AParidhi1112) · [Apache Airflow](https://github.com/apache/airflow/pulls?q=is%3Apr+author%3AParidhi1112) · [Apache NiFi](https://github.com/apache/nifi/pulls?q=is%3Apr+author%3AParidhi1112) · [Spring Tools](https://github.com/spring-projects/spring-tools/pull/2142) · [Firecrawl](https://github.com/firecrawl/firecrawl/pulls?q=is%3Apr+author%3AParidhi1112)
+### All upstream contributions by repository
+
+Expand each repository to explore my pull requests.
+
+<details>
+<summary><b>StarRocks</b> — 9 PRs · 3 merged</summary>
+
+| PR | Contribution | Status |
+| :--- | :--- | :--- |
+| [#87550](https://github.com/StarRocks/starrocks/pull/87550) | Skip unavailable FEs during external table refresh | **Merged** |
+| [#86845](https://github.com/StarRocks/starrocks/pull/86845) | Use slot ID for the Iceberg op code column | **Merged** |
+| [#85450](https://github.com/StarRocks/starrocks/pull/85450) | Fix hidden path handling in remove_orphan_files | **Merged** |
+| [#88042](https://github.com/StarRocks/starrocks/pull/88042) | Avoid deadlock when altering partition retention condition | Open |
+| [#87608](https://github.com/StarRocks/starrocks/pull/87608) | Ensure deterministic ordering of Iceberg partition fields | Open |
+| [#87527](https://github.com/StarRocks/starrocks/pull/87527) | Fix correlated subquery field resolution in nested joins | Open |
+| [#87265](https://github.com/StarRocks/starrocks/pull/87265) | Fix IS_DEFAULT reporting in applicable_roles and role_edges | Open |
+| [#86779](https://github.com/StarRocks/starrocks/pull/86779) | Fix incorrect COUNT DISTINCT rewrite using MV arrays | Open |
+| [#85877](https://github.com/StarRocks/starrocks/pull/85877) | Clean up orphan tablets on concurrent CREATE TABLE IF NOT EXISTS | Open |
+
+[View my contributions to StarRocks](https://github.com/StarRocks/starrocks/pulls?q=is%3Apr+author%3AParidhi1112)
+
+</details>
+
+<details>
+<summary><b>Apache Airflow</b> — 8 PRs · 3 merged</summary>
+
+| PR | Contribution | Status |
+| :--- | :--- | :--- |
+| [#79391](https://github.com/apache/airflow/pull/79391) | Preserve Kinesis shard recovery position after triggerer restart | **Merged** |
+| [#79314](https://github.com/apache/airflow/pull/79314) | Prevent DynamoDBValueSensorTrigger from being used as an asset watcher | **Merged** |
+| [#78902](https://github.com/apache/airflow/pull/78902) | Fix triggerer heartbeat starvation during event bursts | **Merged** |
+| [#79719](https://github.com/apache/airflow/pull/79719) | Log Kafka broker errors for shared stream watchers | Open |
+| [#79427](https://github.com/apache/airflow/pull/79427) | Avoid full Dag deserialization for partitioned asset events | Open |
+| [#79326](https://github.com/apache/airflow/pull/79326) | Clarify HttpEventTrigger polling intervals and request timeouts | Open |
+| [#79304](https://github.com/apache/airflow/pull/79304) | Handle malformed JSON in SQS JSONPath filtering | Open |
+| [#79226](https://github.com/apache/airflow/pull/79226) | Fix trigger cleanup SDK calls hanging during triggerer shutdown | Open |
+
+[View my contributions to Apache Airflow](https://github.com/apache/airflow/pulls?q=is%3Apr+author%3AParidhi1112)
+
+</details>
+
+<details>
+<summary><b>Apache NiFi</b> — 1 PR · 0 merged</summary>
+
+| PR | Contribution | Status |
+| :--- | :--- | :--- |
+| [#12099](https://github.com/apache/nifi/pull/12099) | NIFI-16684 Reset ListenHTTP session factory on scheduling | Open |
+
+[View my contributions to Apache NiFi](https://github.com/apache/nifi/pulls?q=is%3Apr+author%3AParidhi1112)
+
+</details>
+
+<details>
+<summary><b>Spring Tools</b> — 1 PR · 0 merged</summary>
+
+| PR | Contribution | Status |
+| :--- | :--- | :--- |
+| [#2142](https://github.com/spring-projects/spring-tools/pull/2142) | GH-2128: Fix Lombok-aware bean injection completion | Open |
+
+[View my contributions to Spring Tools](https://github.com/spring-projects/spring-tools/pulls?q=is%3Apr+author%3AParidhi1112)
+
+</details>
+
+<details>
+<summary><b>Firecrawl</b> — 2 PRs · 0 merged</summary>
+
+| PR | Contribution | Status |
+| :--- | :--- | :--- |
+| [#6380](https://github.com/firecrawl/firecrawl/pull/6380) | feat(tests): add max_concurrency unit tests for sync crawl request preparation | Open |
+| [#6182](https://github.com/firecrawl/firecrawl/pull/6182) | fix(python-sdk): allow nullable max concurrency | Open |
+
+[View my contributions to Firecrawl](https://github.com/firecrawl/firecrawl/pulls?q=is%3Apr+author%3AParidhi1112)
+
+</details>
+
+*Status snapshot: December 30, 2026. Follow the linked PRs for the latest status.*
 
 ---
 
 ## 💼 Experience
 
-### Software Engineer — Oracle financial workflow platform
+### Software Engineer — Oracle
 *Aug 2024 – Aug 2025*
 
 - Architected event-driven data pipelines processing **100K+ AES-encrypted records monthly** with **99.9% accuracy**.
 - Redesigned eight Oracle Integration Cloud services using idempotent REST APIs and eventual consistency, improving throughput by **30%** and enabling horizontal scalability to **3M+ daily transaction events**.
 - Built an LLM-powered documentation platform that reduced client onboarding time by **70%**.
+
+### Global client experience
+
+Across my professional engagements, I have contributed to enterprise solutions for clients including **Kaiser Permanente, Oracle, GE Vernova, GE HealthCare, GE Aerospace, Whitbread, Staffbase, Workday, PwC and Salesforce**, as well as UK policing and defense-sector projects. These engagements span healthcare, energy, aerospace and aviation, enterprise technology, hospitality and public-sector domains across different regions.
 
 ## 💻 Tech Stack
 
