@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 218" width="1200" height="218" role="img" aria-labelledby="title desc">
+<title id="title">My engineering workflow</title><desc id="desc">Investigate the issue, design and implement, validate with regression tests, and contribute upstream. Maintainer feedback informs the next iteration.</desc>
+<style>
+:root{--bg:#f6f8fa;--panel:#ffffff;--edge:#d0d7de;--ink:#1f2328;--muted:#59636e;--blue:#0969da;--green:#1a7f37;--track:#afb8c1}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1117;--panel:#161b22;--edge:#30363d;--ink:#f0f6fc;--muted:#9da7b3;--blue:#58a6ff;--green:#3fb950;--track:#48515e}}
+text{font-family:system-ui,Segoe UI,sans-serif;fill:var(--ink)}
+.heading{font-size:13px;letter-spacing:2.8px;font-weight:700;fill:var(--muted)}
+.step{font-size:18px;font-weight:700}.sub{font-size:14px;fill:var(--muted)}.num{font-size:13px;font-weight:700;fill:var(--blue)}
+.signal{stroke:var(--blue);stroke-width:3.5;stroke-linecap:round;stroke-dasharray:12 70;animation:travel 2s linear infinite}
+.s2{animation-delay:-.55s}.s3{animation-delay:-1.1s}
+@keyframes travel{to{stroke-dashoffset:-82}}
+.feedback{stroke:var(--green);stroke-width:2;stroke-dasharray:5 7;animation:feedback 4s linear infinite}
+@keyframes feedback{to{stroke-dashoffset:48}}
+@media(prefers-reduced-motion:reduce){.signal,.feedback{animation:none}}
+</style>
+<rect x="1" y="1" width="1198" height="216" rx="16" fill="var(--bg)" stroke="var(--edge)"/>
+<text class="heading" x="30" y="31">HOW I ENGINEER</text>
+<g fill="var(--panel)" stroke="var(--edge)"><rect x="30" y="51" width="245" height="106" rx="12"/><rect x="328" y="51" width="245" height="106" rx="12"/><rect x="627" y="51" width="245" height="106" rx="12"/><rect x="925" y="51" width="245" height="106" rx="12"/></g>
+<g fill="none" stroke="var(--track)" stroke-width="2"><path d="M275 104H328M573 104H627M872 104H925"/></g>
+<g fill="none"><path class="signal" d="M278 104H324"/><path class="signal s2" d="M576 104H623"/><path class="signal s3" d="M875 104H921"/></g>
+<g stroke="var(--blue)" stroke-width="2" fill="none"><path d="m318 98 7 6-7 6m299-12 7 6-7 6m291-12 7 6-7 6"/></g>
+<g><text class="num" x="47" y="74">01 / UNDERSTAND</text><text class="step" x="47" y="102">Investigate</text><text class="sub" x="47" y="125">Reproduce · root cause</text><text class="sub" x="47" y="143">Explore with AI assistance</text>
+<text class="num" x="345" y="74">02 / BUILD</text><text class="step" x="345" y="102">Design &amp; implement</text><text class="sub" x="345" y="125">Evaluate trade-offs</text><text class="sub" x="345" y="143">Focused, maintainable fixes</text>
+<text class="num" x="644" y="74">03 / VERIFY</text><text class="step" x="644" y="102">Test &amp; validate</text><text class="sub" x="644" y="125">Regression · edge cases</text><text class="sub" x="644" y="143">Preserve existing behavior</text>
+<text class="num" x="942" y="74" style="fill:var(--green)">04 / GIVE BACK</text><text class="step" x="942" y="102">Contribute upstream</text><text class="sub" x="942" y="125">PR · review · collaboration</text><text class="sub" x="942" y="143">Learn from maintainers</text></g>
+<path class="feedback" d="M1047 157V186H153V157" fill="none"/><path d="m147 164 6-7 6 7" fill="none" stroke="var(--green)" stroke-width="2"/>
+<rect x="463" y="173" width="274" height="26" rx="13" fill="var(--bg)" stroke="var(--edge)"/><text x="600" y="190" text-anchor="middle" font-size="12" font-weight="600" style="fill:var(--green)">Feedback → next iteration</text>
+</svg>
