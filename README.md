@@ -108,20 +108,13 @@ This experience shaped my approach to engineering: design for failure, prioritiz
 **Rensselaer Polytechnic Institute** · M.S. Information Technology (Data Science & Analytics)  
 Aug 2025 – May 2026 · **GPA: 3.93/4.0** · Beta Gamma Sigma Honors
 
-## GitHub activity & problem solving
+## Coding & community activity
 
-<div align="center">
+I practice algorithms and data structures on LeetCode and apply those fundamentals to real engineering problems through open-source contributions.
 
-<img src="https://github-readme-stats.vercel.app/api?username=Paridhi1112&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub statistics" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Paridhi1112&layout=compact&theme=tokyonight&hide_border=true" alt="Top repository languages" height="165"/>
-
-<img src="https://streak-stats.demolab.com/?user=Paridhi1112&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-
-[![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=Paridhi1112&theme=tokyo-night&hide_border=true)](https://github.com/Paridhi1112)
-
-[![LeetCode statistics](https://leetcard.jacoblin.cool/Paridhi11?theme=dark&font=Poppins&ext=heatmap)](https://leetcode.com/u/Paridhi11/)
-
-</div>
+- **[Upstream contributions](https://github.com/search?q=is%3Apr+author%3AParidhi1112+-user%3AParidhi1112&type=pullrequests)** — bug fixes, regression tests and community collaboration.
+- **[GitHub activity](https://github.com/Paridhi1112?tab=overview)** — contribution history, repositories and ongoing work.
+- **[LeetCode profile](https://leetcode.com/u/Paridhi11/)** — problem-solving practice and coding progress.
 
 ## Let's build something meaningful
 
