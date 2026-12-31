@@ -1,4 +1,4 @@
-# Hi, I'm Paridhi Goyal 👋
+<h1 align="center"><img src="assets/profile-hero.svg" width="100%" alt="Paridhi Goyal — Software Engineer, Backend and Distributed Systems" /></h1>
 
 <div align="center">
 
@@ -26,6 +26,8 @@ I'm a software engineer passionate about building **reliable backend systems, di
 - 🌍 **Open source:** Contributing to StarRocks, Apache Airflow, Apache NiFi, Spring Tools and Firecrawl. I value giving back, learning from maintainers and collaborating with the developer community.
 - 🌱 **Currently exploring:** Database internals, concurrency, resilient data pipelines, system design and agentic AI.
 - 🤖 **Learning with AI:** I use Claude Code and ChatGPT to deepen my understanding of unfamiliar codebases, explore designs and strengthen my testing and debugging skills. I independently review and validate the code I contribute.
+
+<p align="center"><img src="assets/engineering-flow.svg" width="100%" alt="Engineering workflow: investigate, design and implement, test and validate, contribute upstream, and iterate on feedback." /></p>
 
 ## 🌍 Open-Source Contributions
 
@@ -232,7 +234,7 @@ Aug 2025 – May 2026 · **3.93/4.0 GPA** · Beta Gamma Sigma Honors
 
 <p align="center"><strong>CODE → CONTRIBUTE → LEARN → REPEAT</strong></p>
 
-### 🐍 Contribution arcade
+### 🐍 Level 01 · Contribution snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Paridhi1112/Paridhi1112/output/snake.svg" />
@@ -240,7 +242,28 @@ Aug 2025 – May 2026 · **3.93/4.0 GPA** · Beta Gamma Sigma Honors
   <img src="https://raw.githubusercontent.com/Paridhi1112/Paridhi1112/output/snake.svg" alt="Animated snake traversing my GitHub contribution graph" width="100%" />
 </picture>
 
-<p align="center"><sub>Generated from my GitHub contributions using <a href="https://github.com/Platane/snk">snk</a> · <a href="https://github.com/Paridhi1112/Paridhi1112/actions/workflows/snake.yml">Animation workflow</a></sub></p>
+<details>
+<summary><strong>👾 Unlock bonus levels · Pac-Man + Galaga</strong></summary>
+
+### 👻 Level 02 · Chase the commits
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Paridhi1112/Paridhi1112/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Paridhi1112/Paridhi1112/output/pacman-contribution-graph.svg" />
+  <img src="https://raw.githubusercontent.com/Paridhi1112/Paridhi1112/output/pacman-contribution-graph.svg" alt="Pac-Man and ghosts on my GitHub contribution grid" width="100%" />
+</picture>
+
+### 🚀 Level 03 · Galactic contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Paridhi1112/Paridhi1112/output/galaga-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Paridhi1112/Paridhi1112/output/galaga-contribution-graph.svg" />
+  <img src="https://raw.githubusercontent.com/Paridhi1112/Paridhi1112/output/galaga-contribution-graph.svg" alt="Galaga-style spaceship traversing my GitHub contribution grid" width="100%" />
+</picture>
+
+</details>
+
+<p align="center"><sub>Generated from my GitHub contributions using <a href="https://github.com/Platane/snk">snk</a> and <a href="https://github.com/abozanona/pacman-contribution-graph">Arcade Contribution Graph</a> · <a href="https://github.com/Paridhi1112/Paridhi1112/actions/workflows/snake.yml">Animation workflow</a></sub></p>
 
 ### Problem solving
 
