@@ -11,6 +11,10 @@
 
 📍 Seattle, WA · 🎓 Rensselaer Polytechnic Institute · 💻 Oracle engineering experience
 
+**Reliable systems. Meaningful contributions. Continuous learning.**
+
+[About](#-about-me) · [Open Source](#-open-source-contributions) · [Experience](#-experience) · [Toolbox](#-tech-stack) · [Projects](#-featured-projects) · [Activity](#-coding--community-activity)
+
 </div>
 
 ---
@@ -129,6 +133,11 @@ Across my professional engagements, I have contributed to enterprise solutions f
 
 ## 💻 Tech Stack
 
+**Java · Python · Distributed Systems · Apache NiFi · Airflow · ELK Stack · Applied AI**
+
+<details>
+<summary><strong>🧰 Explore my complete engineering toolbox</strong></summary>
+
 **Languages & Backend**
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
@@ -176,15 +185,43 @@ Google ADK · Llama · LLM integration · Claude Code · ChatGPT
 
 Cloudflare · Maven · JUnit · pytest · CI · WSL · Regression testing
 
+</details>
+
 ---
 
 ## 📌 Featured Projects
 
-- **[MAARS Enterprise](https://github.com/Paridhi1112/MAARS-Enterprise)** — Multi-agent research platform with four specialized agents, human-reviewed planning, real-time streaming and persistent storage. *Next.js, FastAPI, LangChain, Gemini, PostgreSQL · Jan–Aug 2026.*
-- **[ClaimArmor AI](https://github.com/Paridhi1112/claimarmor-ai)** — Agent orchestration with sandboxed read-only MCP tools and human-in-the-loop approval. *Python, Google ADK, Gemini.*
-- **[OIC-to-Mermaid](https://github.com/Paridhi1112/oic-iar-to-mermaid)** — Integration metadata analysis, architecture visualization and documentation using a deterministic parser with optional LLM generation. *TypeScript, OIC.*
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>01 / MULTI-AGENT AI</sub>
+      <h3><a href="https://github.com/Paridhi1112/MAARS-Enterprise">MAARS Enterprise</a></h3>
+      Four specialized research agents, human-reviewed planning, real-time streaming and persistent storage.
+      <p><sub>Next.js · FastAPI · LangChain · Gemini · PostgreSQL · Jan–Aug 2026</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <sub>02 / AGENT ORCHESTRATION</sub>
+      <h3><a href="https://github.com/Paridhi1112/claimarmor-ai">ClaimArmor AI</a></h3>
+      Agent orchestration with sandboxed read-only MCP tools and human-in-the-loop approval.
+      <p><sub>Python · Google ADK · Gemini · MCP</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>03 / DEVELOPER PRODUCTIVITY</sub>
+      <h3><a href="https://github.com/Paridhi1112/oic-iar-to-mermaid">OIC-to-Mermaid</a></h3>
+      Integration metadata analysis, architecture visualization and documentation using a deterministic parser with optional LLM generation.
+      <p><sub>TypeScript · OIC</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <sub>EXPLORE MORE</sub>
+      <h3><a href="https://paridhi-goyal-portfolio.vercel.app/">Portfolio</a></h3>
+      Detailed project showcases and professional background.
+      <p><a href="https://github.com/Paridhi1112?tab=repositories">Browse all repositories →</a></p>
+    </td>
+  </tr>
+</table>
 
-[Explore my portfolio for detailed project showcases →](https://paridhi-goyal-portfolio.vercel.app/)
 
 ## 🎓 Education
 
@@ -192,6 +229,20 @@ Cloudflare · Maven · JUnit · pytest · CI · WSL · Regression testing
 Aug 2025 – May 2026 · **3.93/4.0 GPA** · Beta Gamma Sigma Honors
 
 ## 📊 Coding & Community Activity
+
+<p align="center"><strong>CODE → CONTRIBUTE → LEARN → REPEAT</strong></p>
+
+### 🐍 Contribution arcade
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Paridhi1112/Paridhi1112/output/snake.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Paridhi1112/Paridhi1112/output/snake-light.svg" />
+  <img src="https://raw.githubusercontent.com/Paridhi1112/Paridhi1112/output/snake.svg" alt="Animated snake traversing my GitHub contribution graph" width="100%" />
+</picture>
+
+<p align="center"><sub>Generated from my GitHub contributions using <a href="https://github.com/Platane/snk">snk</a> · <a href="https://github.com/Paridhi1112/Paridhi1112/actions/workflows/snake.yml">Animation workflow</a></sub></p>
+
+### Problem solving
 
 <div align="center">
 
